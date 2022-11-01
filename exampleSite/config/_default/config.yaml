@@ -1,0 +1,4 @@
+title: Example Ref/Relref Site
+module:
+  imports:
+    - path: github.com/faetools/module-toc
