@@ -3,6 +3,35 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">A table of contents where you want it</h3>
+
+A Hugo module with a shortcode that puts the table of contents of a page anywhere in its text, with links to its headings.
+
+## Usage
+
+Import the module in the configuration of the site or module:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-toc
+```
+
+Then write this where the table should be:
+
+```go-html-template
+{{< toc >}}
+```
+
+Which headings it lists is up to [Hugo's settings](https://gohugo.io/configuration/markup/#table-of-contents), the second and third level if not set:
+
+```yaml
+markup:
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+```
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.

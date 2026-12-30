@@ -1,7 +1,9 @@
 {
+	"description": "Hugo module with a shortcode that puts a page's table of contents anywhere in its text.",
 	"coverage": 100,
 	"devtoolVersion": "v0.0.0-20261229190914-d86fc817d2cb",
 	"kind": "hugo",
+	"reviewed": "2026-12-30T19:10:42Z",
 	"private": true,
 	"tools": {
 		"gotmplfmt": "v0.5.0",
